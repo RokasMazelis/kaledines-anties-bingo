@@ -16,7 +16,7 @@ Tiesiog atidarius `index.html` dainos negros, todėl:
 2. Paleisk `python3 -m http.server 8000` (Windows: `py -m http.server 8000`).
 3. Naršyklėje atidaryk <http://localhost:8000>.
 
-Prieš vakarėlį nustatymuose paleisk vaizdo įrašų patikrą: ji parodys, ar visos
+Prieš vakarėlį skiltyje „Nustatymai“ paspausk „Patikrinti visus 90 vaizdo įrašus“: pamatysi, ar visos
 dainos veikia. Žaidimo metu laikyk šį naršyklės langą priekyje.
 
 ## Kortelės
@@ -26,7 +26,7 @@ lapą per vidurį. Viena juostelė – vienas žaidėjas, po kortelę kiekvienam
 
 ## Kaip žaisti
 
-1. Paspausk „Play“. Groja 30 sekundžių ištrauka, tada kita daina.
+1. Paspausk „Pradėti“. Groja 30 sekundžių ištrauka, tada kita daina.
 2. Atpažinai dainą? Pažymėk ją savo kortelėje.
 3. Surinkai raundo figūrą? Šauk BINGO!
 4. Vedėjas spaudžia BINGO!, pasirenka žaidėjo numerį, ir žaidimas patikrina kortelę.
